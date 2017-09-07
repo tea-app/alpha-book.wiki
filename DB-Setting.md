@@ -1,18 +1,16 @@
-## データベース設定
-
-## 蔵書情報(books)
+### 蔵書情報(books)
 |id|book_id|isbn|title|author|image|status|cate|regist_at|update_at|
 |--|--|--|--|--|--|--|--|--|--|
 |1|`book_id`|`isbn`|`TITLE`|`author`|`image_link`|`user_id`|`cate_num`|2017-09-04|2017-09-09|
 
 
-## ユーザ情報(users)
+### ユーザ情報(users)
 |id|user_id|name|create_at|
 |--|--|--|--|
 |1|`user_id`|`user_name`|2017-09-03|
 
 
-## 貸出履歴(histories)
+### 貸出履歴(histories)
 |id|book_id|user_id|status|device|IP|at|
 |--|--|--|--|--|--|--|
 |1|`book_id`|`user_id`|`status`|`device(default:1)`|`ip_add`|2017-09-04|
@@ -21,7 +19,7 @@ status = 1 -> lend<br>
 status = 0 -> return<br>
 
 
-## カテゴリ管理(categories)
+### カテゴリ管理(categories)
 |id|cate_name|
 |--|--|
 |1|`cate_name`|
