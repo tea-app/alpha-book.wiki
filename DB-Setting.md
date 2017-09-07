@@ -23,6 +23,8 @@ status = 0 -> return
 |id|cate_name|
 |--|--|
 |1|`cate_name`|
+
+
 DB_NAME : alpha_book
 PASS : password
 host : localhost
